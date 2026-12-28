@@ -127,8 +127,8 @@ body {
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
-  gap: 32px;
-  flex-wrap: wrap;
+  gap: 24px;
+  flex-wrap: nowrap;
 }
 
 .footer-logo {
@@ -136,6 +136,8 @@ body {
   text-decoration: none;
   font-size: 28px;
   font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .footer-col {
@@ -144,6 +146,7 @@ body {
   gap: 4px;
   font-size: 13px;
   color: #d1d5db;
+  min-width: 0;
 }
 
 .footer-col strong {
@@ -154,6 +157,7 @@ body {
 .footer-socials {
   display: flex;
   gap: 12px;
+  flex-shrink: 0;
 }
 
 .footer-socials a {
@@ -165,11 +169,14 @@ body {
   background-color: #ffffff;
   color: #2f2f2f;
   text-decoration: none;
-  font-weight: 700;
 }
 
 @media (max-width: 900px) {
   .articles-grid {
     grid-template-columns: 1fr;
+  }
+
+  .footer-inner {
+    flex-wrap: wrap;
   }
 }
