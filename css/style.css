@@ -118,17 +118,54 @@ body {
 }
 
 .site-footer {
-  border-top: 1px solid #e5e7eb;
-  background-color: #ffffff;
+  background-color: #2f2f2f;
+  color: #ffffff;
+  padding: 40px 0;
 }
 
 .footer-inner {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
-  min-height: 64px;
-  color: #4b5563;
-  font-size: 14px;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.footer-logo {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  color: #d1d5db;
+}
+
+.footer-col strong {
+  color: #ffffff;
+  margin-bottom: 2px;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 12px;
+}
+
+.footer-socials a {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  color: #2f2f2f;
+  text-decoration: none;
+  font-weight: 700;
 }
 
 @media (max-width: 900px) {
