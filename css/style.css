@@ -9,7 +9,9 @@
 body {
   margin: 0;
   font-family: "Inter", sans-serif;
-}.container {
+}
+
+.container {
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 24px;
@@ -42,3 +44,34 @@ body {
   text-decoration: none;
   color: #374151;
 }
+
+.hero {
+  padding: 80px 0;
+  background-color: #f9fafb;
+}
+
+.hero-inner {
+  max-width: 720px;
+}
+
+.hero h1 {
+  margin: 0 0 16px;
+  font-size: 44px;
+  line-height: 1.15;
+  color: #111827;
+}
+
+.hero p {
+  margin: 0 0 24px;
+  font-size: 18px;
+  color: #4b5563;
+}
+
+.hero-btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  background-color: #111827;
+  color: #ffffff;
