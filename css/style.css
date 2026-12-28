@@ -28,25 +28,29 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  min-height: 72px;
+  min-height: 92px;
+  gap: 24px;
 }
 
 .logo {
+  display: inline-flex;
+  align-items: center;
   text-decoration: none;
-  font-weight: 700;
-  font-size: 20px;
   color: #111827;
+  flex-shrink: 0;
 }
 
 .nav {
   display: flex;
-  gap: 24px;
+  align-items: center;
+  gap: 36px;
 }
 
 .nav a {
   text-decoration: none;
   font-weight: 500;
   color: #374151;
+  white-space: nowrap;
 }
 
 .nav a:hover {
@@ -186,6 +190,11 @@ body {
 @media (max-width: 900px) {
   .articles-grid {
     grid-template-columns: 1fr;
+  }
+
+  .header-inner {
+    flex-wrap: wrap;
+    min-height: 72px;
   }
 
   .footer-inner {
