@@ -9,6 +9,8 @@
 body {
   margin: 0;
   font-family: "Inter", sans-serif;
+  background-color: #ffffff;
+  color: #111827;
 }
 
 .container {
@@ -32,6 +34,7 @@ body {
 .logo {
   text-decoration: none;
   font-weight: 700;
+  font-size: 20px;
   color: #111827;
 }
 
@@ -42,7 +45,12 @@ body {
 
 .nav a {
   text-decoration: none;
+  font-weight: 500;
   color: #374151;
+}
+
+.nav a:hover {
+  color: #111827;
 }
 
 .hero {
@@ -84,6 +92,10 @@ body {
   color: #374151;
 }
 
+.section-link:hover {
+  color: #111827;
+}
+
 .articles-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -115,6 +127,7 @@ body {
 .article-card p {
   margin: 0;
   color: #4b5563;
+  line-height: 1.5;
 }
 
 .site-footer {
@@ -125,9 +138,9 @@ body {
 
 .footer-inner {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   justify-content: space-between;
-  gap: 24px;
+  gap: 32px;
   flex-wrap: nowrap;
 }
 
@@ -177,5 +190,6 @@ body {
 
   .footer-inner {
     flex-wrap: wrap;
+    align-items: flex-start;
   }
 }
